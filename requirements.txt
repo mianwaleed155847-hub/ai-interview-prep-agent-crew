@@ -1,0 +1,8 @@
+crewai
+crewai-tools
+litellm
+pypdf
+nest_asyncio
+streamlit
+pyngrok
+requests
